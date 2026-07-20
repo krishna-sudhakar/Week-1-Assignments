@@ -3,10 +3,10 @@
 ## Project 1 – Personal Portfolio Website
 
 **GitHub Repository**
-https://github.com/krishna-sudhakar/Portfolio-Website
+https://github.com/krishna-sudhakar/My-profolio-Website
 
 **Live Demo**
-https://YOUR_USERNAME.github.io/Portfolio-Website
+https://krishna-sudhakar.github.io/My-profolio-Website/
 
 ---
 
