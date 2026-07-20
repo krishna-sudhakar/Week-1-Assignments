@@ -13,7 +13,7 @@ https://krishna-sudhakar.github.io/My-profolio-Website/
 ## Project 2 – React Components Practice
 
 **GitHub Repository**
-https://github.com/YOUR_USERNAME/React-Components
+https://github.com/krishna-sudhakar/react-components-practice
 
 ---
 
