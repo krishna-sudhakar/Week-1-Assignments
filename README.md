@@ -20,10 +20,10 @@ https://github.com/krishna-sudhakar/react-components-practice
 ## Project 3 – React Blog UI
 
 **GitHub Repository**
-https://github.com/YOUR_USERNAME/React-Blog-UI
+https://github.com/krishna-sudhakar/React-Blog-UI
 
 **Live Demo**
-react-blog-loakr0df2-krishna-sudhakars-projects.vercel.app
+https://react-blog-loakr0df2-krishna-sudhakars-projects.vercel.app/
 
 ---
 
