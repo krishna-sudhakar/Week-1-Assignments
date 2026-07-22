@@ -23,7 +23,7 @@ https://github.com/krishna-sudhakar/react-components-practice
 https://github.com/YOUR_USERNAME/React-Blog-UI
 
 **Live Demo**
-https://YOUR_USERNAME.github.io/React-Blog-UI
+react-blog-loakr0df2-krishna-sudhakars-projects.vercel.app
 
 ---
 
